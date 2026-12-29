@@ -1,0 +1,5 @@
+[
+  {"camera": {"wrist": {"fovy": [72]}}},
+  {"light": {"key_light": {"diffuse": [0.78, 0.78, 0.78]}}},
+  {"geom": {"table_top": {"friction": [0.95, 0.01, 0.001]}}}
+]

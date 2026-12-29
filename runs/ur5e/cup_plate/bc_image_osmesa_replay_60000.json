@@ -1,0 +1,42 @@
+{
+  "robot": "ur5e",
+  "task": "cup_plate",
+  "parameters": {},
+  "max_steps": 1000,
+  "success_rate": 1.0,
+  "successes": 1,
+  "n": 1,
+  "wilson_95": [
+    0.20654931437723745,
+    1.0
+  ],
+  "episodes": [
+    {
+      "seed": 60000,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 52,
+      "reward": 95.50401996143323,
+      "failure": ""
+    }
+  ],
+  "by_goal_slot": {
+    "0": {
+      "n": 1,
+      "successes": 1,
+      "success_rate": 1.0
+    }
+  },
+  "runtime_provenance": {
+    "environment_sha256": "f58584687cefa4f1f0e4524376c1ab0e7dc8fde88e61e5e0fe640c311fafef94",
+    "scenes_sha256": "6b5cdc47f0a9f43fcffdfdca61f3f344f87f7291aa332b59d71fbae183eb753c",
+    "mujoco_version": "3.3.7",
+    "reward_version": 3,
+    "success_version": 2,
+    "render_backend": "osmesa",
+    "platform": "linux"
+  },
+  "checkpoint": "runs/ur5e/cup_plate/bc_image/best.ts",
+  "kind": "bc",
+  "checkpoint_sha256": "2c1e2bbf1322cb836dbab0c94580a0b08ab54841784257a29743d7b6df9b1761"
+}

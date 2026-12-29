@@ -1,0 +1,4 @@
+{
+  "checkpoint": "/workspace/runs/ppo_normal_resets/experts/ur5e/cup_plate/last.zip",
+  "selection_seed": 50000
+}

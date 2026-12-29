@@ -1,0 +1,112 @@
+..........................................                               [100%]
+=============================== warnings summary ===============================
+tests/test_curriculum.py: 9 warnings
+tests/test_lerobot.py: 2 warnings
+  /usr/local/lib/python3.12/site-packages/datasets/features/features.py:561: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+    return int(value)
+
+tests/test_lerobot.py::test_lerobot_roundtrip_alignment_provenance_and_bc
+tests/test_lerobot.py::test_lerobot_roundtrip_alignment_provenance_and_bc
+tests/test_lerobot.py::test_lerobot_writer_rejects_invalid_or_duplicate_episode
+tests/test_lerobot.py::test_collector_defaults_to_native_lerobot
+tests/test_pipeline.py::test_episode_roundtrip_rejects_misalignment_and_overlap
+  /usr/local/lib/python3.12/site-packages/lerobot/datasets/compute_stats.py:154: RuntimeWarning: Converting input from bool to <class 'numpy.uint8'> for compatibility.
+    hist, _ = np.histogram(batch[:, i], bins=self._bin_edges[i])
+
+tests/test_lerobot.py::test_lerobot_roundtrip_alignment_provenance_and_bc
+tests/test_lerobot.py::test_lerobot_roundtrip_alignment_provenance_and_bc
+tests/test_lerobot.py::test_lerobot_roundtrip_alignment_provenance_and_bc
+tests/test_lerobot.py::test_collector_defaults_to_native_lerobot
+tests/test_pipeline.py::test_episode_roundtrip_rejects_misalignment_and_overlap
+  /usr/local/lib/python3.12/site-packages/torchvision/io/_video_deprecation_warning.py:5: UserWarning: The video decoding and encoding capabilities of torchvision are deprecated from version 0.22 and will be removed in version 0.24. We recommend that you migrate to TorchCodec, where we'll consolidate the future decoding/encoding capabilities of PyTorch: https://github.com/pytorch/torchcodec
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+42 passed, 21 warnings in 215.56s (0:03:35)
+runs/scene.png
+{
+  "schema": 1,
+  "algorithm": "PPO",
+  "robot": "ur5e",
+  "task": "cup_plate",
+  "timesteps": 64,
+  "parameter_delta_l2": 0.3472153842449188,
+  "seed": 0,
+  "reward_stage": "place",
+  "sha256": "4d2f644ad12a6cd904e220d762bc0fc5fa577d9dea45b0bd2a78a85812f00c23",
+  "config": {
+    "robot": "ur5e",
+    "task": "cup_plate",
+    "total_steps": 64,
+    "n_steps": 32,
+    "n_envs": 1,
+    "seed": 0,
+    "learning_rate": 0.0003,
+    "ent_coef": 0.01,
+    "reward_stage": "place",
+    "parameters": {},
+    "resume": null,
+    "gamma": 0.995,
+    "reward_version": 3,
+    "checkpoint_every": 250000,
+    "curriculum_bank": null,
+    "curriculum_phase": null,
+    "curriculum_bank_sha256": null,
+    "normal_fraction": 0.1,
+    "bounded_policy": false,
+    "reset_std": null,
+    "max_steps": 1000,
+    "transfer": null,
+    "scenes_sha256": "6b5cdc47f0a9f43fcffdfdca61f3f344f87f7291aa332b59d71fbae183eb753c",
+    "environment_sha256": "f58584687cefa4f1f0e4524376c1ab0e7dc8fde88e61e5e0fe640c311fafef94",
+    "trainer_sha256": "a6923ffcad288898c2a1d43df5f65087a42434740f017db2526610586a7d137a",
+    "policy_source_sha256": "3b88e40ddc09504675702b82f6b4a43bb6267ca16a1d11c112c13514e2e0fee7",
+    "use_sde": false,
+    "sde_sample_freq": 8,
+    "curriculum_window": 0,
+    "actor_head_scale": 1.0,
+    "cartesian_action_scale": 1.0,
+    "exploration_scale": 1.0,
+    "policy_class": "ActorCriticPolicy",
+    "noise_scale_kind": "action",
+    "initial_action_std": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  }
+}
+
+real	1m0.160s
+user	0m28.582s
+sys	0m22.500s
+Train stage stage_000
+Train stage stage_001
+Train stage stage_002
+Train stage stage_003
+Train stage stage_004
+Train stage stage_005
+Train stage stage_006
+Train stage stage_007
+Train stage stage_008
+Train stage stage_009
+Train stage stage_010
+Train stage stage_011
+Train stage stage_012
+Train stage stage_013
+Train stage stage_014
+Train stage stage_015
+Train stage stage_016
+Train stage stage_017
+Train stage stage_018
+Train stage stage_019
+Train stage stage_020
+Train stage stage_021
+Train stage stage_022
+Train stage stage_023
+Train stage stage_024
+Train stage stage_025
+Train stage stage_026
+Train stage stage_027
+Final checkpoint: /workspace/runs/ppo/experts/ur5e/cup_plate/last.zip

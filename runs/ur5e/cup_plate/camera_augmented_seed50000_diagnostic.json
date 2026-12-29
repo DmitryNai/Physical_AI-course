@@ -1,0 +1,2017 @@
+{
+  "seed": 50000,
+  "parameters": {
+    "camera": {
+      "overview": {
+        "fovy": [
+          42
+        ]
+      }
+    }
+  },
+  "checkpoint_sha256": "b1bea4e689bf87baa62c16c1f8afc0ee8d264c60a6b972758092c4eda7a29c24",
+  "inspected_steps": 200,
+  "max_stable_steps": 0,
+  "rows": [
+    {
+      "step": 1,
+      "xy_error_m": 0.3142619562674132,
+      "height_error_m": -0.01686768056408655,
+      "upright": 0.9999999892932306,
+      "angular_speed": 0.12651408449618748,
+      "gripper_clearance_m": 0.2861322743586431,
+      "gripper_aperture_m": 0.044613462994551496,
+      "stable_steps": 0
+    },
+    {
+      "step": 2,
+      "xy_error_m": 0.3142610294993059,
+      "height_error_m": -0.015755413552782815,
+      "upright": 0.9999999938149303,
+      "angular_speed": 0.08332043502474547,
+      "gripper_clearance_m": 0.2773909690505466,
+      "gripper_aperture_m": 0.04440531770829924,
+      "stable_steps": 0
+    },
+    {
+      "step": 3,
+      "xy_error_m": 0.31423299654188647,
+      "height_error_m": -0.01576059821144099,
+      "upright": 0.9999999624448039,
+      "angular_speed": 0.23296144105513103,
+      "gripper_clearance_m": 0.2661710875094012,
+      "gripper_aperture_m": 0.044441105379964325,
+      "stable_steps": 0
+    },
+    {
+      "step": 4,
+      "xy_error_m": 0.3142118513003507,
+      "height_error_m": -0.01593079260286223,
+      "upright": 0.9999999577388896,
+      "angular_speed": 0.1591097049054249,
+      "gripper_clearance_m": 0.252357483248793,
+      "gripper_aperture_m": 0.04454259753870003,
+      "stable_steps": 0
+    },
+    {
+      "step": 5,
+      "xy_error_m": 0.31421185526738793,
+      "height_error_m": -0.015961986013651952,
+      "upright": 0.9999999730718098,
+      "angular_speed": 0.27478293755357247,
+      "gripper_clearance_m": 0.23627641551676662,
+      "gripper_aperture_m": 0.04464289310531142,
+      "stable_steps": 0
+    },
+    {
+      "step": 6,
+      "xy_error_m": 0.3141811404203483,
+      "height_error_m": -0.015967153629734887,
+      "upright": 0.9999999807788224,
+      "angular_speed": 0.1842389108148267,
+      "gripper_clearance_m": 0.21851418651060778,
+      "gripper_aperture_m": 0.044737891105804485,
+      "stable_steps": 0
+    },
+    {
+      "step": 7,
+      "xy_error_m": 0.3141764293818077,
+      "height_error_m": -0.015963546652222216,
+      "upright": 0.99999997008701,
+      "angular_speed": 0.15293314226424096,
+      "gripper_clearance_m": 0.19959775264077223,
+      "gripper_aperture_m": 0.044817968274419015,
+      "stable_steps": 0
+    },
+    {
+      "step": 8,
+      "xy_error_m": 0.3141500403638846,
+      "height_error_m": -0.01596645407670705,
+      "upright": 0.9999999580498231,
+      "angular_speed": 0.24150190351276596,
+      "gripper_clearance_m": 0.17995143499712093,
+      "gripper_aperture_m": 0.04488221838211519,
+      "stable_steps": 0
+    },
+    {
+      "step": 9,
+      "xy_error_m": 0.3141468526789819,
+      "height_error_m": -0.015967894018093676,
+      "upright": 0.9999999259026111,
+      "angular_speed": 0.2445352372744457,
+      "gripper_clearance_m": 0.15998607551872424,
+      "gripper_aperture_m": 0.04493481271746917,
+      "stable_steps": 0
+    },
+    {
+      "step": 10,
+      "xy_error_m": 0.31411554184638796,
+      "height_error_m": -0.015969007154919945,
+      "upright": 0.9999999053674085,
+      "angular_speed": 0.21147425553197688,
+      "gripper_clearance_m": 0.1400347447589811,
+      "gripper_aperture_m": 0.04496296927528075,
+      "stable_steps": 0
+    },
+    {
+      "step": 11,
+      "xy_error_m": 0.31411794856191483,
+      "height_error_m": -0.01597131161490345,
+      "upright": 0.9999999069500591,
+      "angular_speed": 0.22989022162343398,
+      "gripper_clearance_m": 0.12048249308012962,
+      "gripper_aperture_m": 0.044969058722775276,
+      "stable_steps": 0
+    },
+    {
+      "step": 12,
+      "xy_error_m": 0.3140893792950198,
+      "height_error_m": -0.015968353800229262,
+      "upright": 0.9999998986236702,
+      "angular_speed": 0.25647745033621877,
+      "gripper_clearance_m": 0.10185073347368093,
+      "gripper_aperture_m": 0.04496611890895157,
+      "stable_steps": 0
+    },
+    {
+      "step": 13,
+      "xy_error_m": 0.3140887483544195,
+      "height_error_m": -0.015969832581424537,
+      "upright": 0.9999999014595632,
+      "angular_speed": 0.32055517146846874,
+      "gripper_clearance_m": 0.08500110119436503,
+      "gripper_aperture_m": 0.044950673150948306,
+      "stable_steps": 0
+    },
+    {
+      "step": 14,
+      "xy_error_m": 0.314062732130979,
+      "height_error_m": -0.015969178659184513,
+      "upright": 0.9999998317400044,
+      "angular_speed": 0.3218632013234374,
+      "gripper_clearance_m": 0.0712453301860594,
+      "gripper_aperture_m": 0.04492864016994017,
+      "stable_steps": 0
+    },
+    {
+      "step": 15,
+      "xy_error_m": 0.313986105855345,
+      "height_error_m": -0.01649092662996332,
+      "upright": 0.9998789667170959,
+      "angular_speed": 1.1716004424295197,
+      "gripper_clearance_m": 0.0653640223097815,
+      "gripper_aperture_m": 0.04495026006022303,
+      "stable_steps": 0
+    },
+    {
+      "step": 16,
+      "xy_error_m": 0.313208032871518,
+      "height_error_m": -0.018001257608956822,
+      "upright": 0.9982598439627697,
+      "angular_speed": 0.6272126360871425,
+      "gripper_clearance_m": 0.07183752206061461,
+      "gripper_aperture_m": 0.045015419570417894,
+      "stable_steps": 0
+    },
+    {
+      "step": 17,
+      "xy_error_m": 0.3135260558470891,
+      "height_error_m": -0.01873545160922291,
+      "upright": 0.9970923017007971,
+      "angular_speed": 0.4446797700873523,
+      "gripper_clearance_m": 0.07930134986644778,
+      "gripper_aperture_m": 0.045000343855498955,
+      "stable_steps": 0
+    },
+    {
+      "step": 18,
+      "xy_error_m": 0.31496989686156823,
+      "height_error_m": -0.018894735654223394,
+      "upright": 0.9977991706106892,
+      "angular_speed": 1.0571468359957839,
+      "gripper_clearance_m": 0.08627230558316638,
+      "gripper_aperture_m": 0.0449950400381686,
+      "stable_steps": 0
+    },
+    {
+      "step": 19,
+      "xy_error_m": 0.31857058998195215,
+      "height_error_m": -0.01789331882621098,
+      "upright": 0.991748854280318,
+      "angular_speed": 2.5119419757343002,
+      "gripper_clearance_m": 0.09177671216689436,
+      "gripper_aperture_m": 0.044987132378803675,
+      "stable_steps": 0
+    },
+    {
+      "step": 20,
+      "xy_error_m": 0.32713220937332055,
+      "height_error_m": -0.014990731012964553,
+      "upright": 0.9413051206593556,
+      "angular_speed": 5.6494320685076636,
+      "gripper_clearance_m": 0.09344795709863575,
+      "gripper_aperture_m": 0.0449287608331377,
+      "stable_steps": 0
+    },
+    {
+      "step": 21,
+      "xy_error_m": 0.3397078559579658,
+      "height_error_m": -0.01302019491700579,
+      "upright": 0.79596794432838,
+      "angular_speed": 6.529466040997404,
+      "gripper_clearance_m": 0.09190413122010746,
+      "gripper_aperture_m": 0.04501834445910645,
+      "stable_steps": 0
+    },
+    {
+      "step": 22,
+      "xy_error_m": 0.35185336475231666,
+      "height_error_m": -0.013445972053445554,
+      "upright": 0.6126474636251408,
+      "angular_speed": 4.500590346909186,
+      "gripper_clearance_m": 0.08950109443218134,
+      "gripper_aperture_m": 0.044975350407679374,
+      "stable_steps": 0
+    },
+    {
+      "step": 23,
+      "xy_error_m": 0.3608942643491554,
+      "height_error_m": -0.015109433265184102,
+      "upright": 0.45400942915358183,
+      "angular_speed": 3.673177053092533,
+      "gripper_clearance_m": 0.08879101685614109,
+      "gripper_aperture_m": 0.044606329563612226,
+      "stable_steps": 0
+    },
+    {
+      "step": 24,
+      "xy_error_m": 0.36793575576548754,
+      "height_error_m": -0.01668847281521524,
+      "upright": 0.31096845253667654,
+      "angular_speed": 3.2833948365437844,
+      "gripper_clearance_m": 0.08888678670876507,
+      "gripper_aperture_m": 0.043789137140144756,
+      "stable_steps": 0
+    },
+    {
+      "step": 25,
+      "xy_error_m": 0.3747639399648267,
+      "height_error_m": -0.0173982388369045,
+      "upright": 0.1492537275538825,
+      "angular_speed": 3.7861994421585523,
+      "gripper_clearance_m": 0.08831756524715871,
+      "gripper_aperture_m": 0.04033908664709462,
+      "stable_steps": 0
+    },
+    {
+      "step": 26,
+      "xy_error_m": 0.38050807785018487,
+      "height_error_m": -0.018320525780135377,
+      "upright": 0.018414416909703447,
+      "angular_speed": 2.4608362677303637,
+      "gripper_clearance_m": 0.08730435139221099,
+      "gripper_aperture_m": 0.026966996078650874,
+      "stable_steps": 0
+    },
+    {
+      "step": 27,
+      "xy_error_m": 0.38275054263758057,
+      "height_error_m": -0.018725222514995865,
+      "upright": -0.02369322393968453,
+      "angular_speed": 1.7060006754100983,
+      "gripper_clearance_m": 0.08654115886991294,
+      "gripper_aperture_m": 0.01101138405786402,
+      "stable_steps": 0
+    },
+    {
+      "step": 28,
+      "xy_error_m": 0.38293481273080954,
+      "height_error_m": -0.018321261832905278,
+      "upright": -0.011384414140364072,
+      "angular_speed": 2.1360968261040854,
+      "gripper_clearance_m": 0.08468577051994686,
+      "gripper_aperture_m": 0.0039962331990686184,
+      "stable_steps": 0
+    },
+    {
+      "step": 29,
+      "xy_error_m": 0.38304550237129953,
+      "height_error_m": -0.01821855853139759,
+      "upright": 0.0009921926996631057,
+      "angular_speed": 0.449172046216958,
+      "gripper_clearance_m": 0.07999053148651228,
+      "gripper_aperture_m": 0.0015969498502490435,
+      "stable_steps": 0
+    },
+    {
+      "step": 30,
+      "xy_error_m": 0.38305830600884994,
+      "height_error_m": -0.01816390821998687,
+      "upright": 0.0012165349443897413,
+      "angular_speed": 0.04684394060761435,
+      "gripper_clearance_m": 0.07265262083922151,
+      "gripper_aperture_m": 0.0006219692559439012,
+      "stable_steps": 0
+    },
+    {
+      "step": 31,
+      "xy_error_m": 0.3830511573932537,
+      "height_error_m": -0.018141400291895537,
+      "upright": 0.001026648016001834,
+      "angular_speed": 0.03261805944994645,
+      "gripper_clearance_m": 0.06368193036911446,
+      "gripper_aperture_m": -8.668463893514311e-06,
+      "stable_steps": 0
+    },
+    {
+      "step": 32,
+      "xy_error_m": 0.38304680212749526,
+      "height_error_m": -0.018130149018333486,
+      "upright": 0.0009293599627973128,
+      "angular_speed": 0.016893798648538554,
+      "gripper_clearance_m": 0.053749599164948314,
+      "gripper_aperture_m": -2.433164677197368e-06,
+      "stable_steps": 0
+    },
+    {
+      "step": 33,
+      "xy_error_m": 0.37362067417396333,
+      "height_error_m": -0.018150783413890648,
+      "upright": 0.005802636798811223,
+      "angular_speed": 0.7223906475707709,
+      "gripper_clearance_m": 0.05184800529122499,
+      "gripper_aperture_m": -0.0006026438471021868,
+      "stable_steps": 0
+    },
+    {
+      "step": 34,
+      "xy_error_m": 0.3610942674026635,
+      "height_error_m": -0.017417295093436702,
+      "upright": -0.013743405244455303,
+      "angular_speed": 1.8609664185681025,
+      "gripper_clearance_m": 0.051583136335516325,
+      "gripper_aperture_m": -0.000625444640580859,
+      "stable_steps": 0
+    },
+    {
+      "step": 35,
+      "xy_error_m": 0.3476270466848545,
+      "height_error_m": -0.017178879317177653,
+      "upright": -0.02326494278722449,
+      "angular_speed": 0.2438187689456978,
+      "gripper_clearance_m": 0.051424618802669145,
+      "gripper_aperture_m": -0.0005194580611031194,
+      "stable_steps": 0
+    },
+    {
+      "step": 36,
+      "xy_error_m": 0.3330535038631586,
+      "height_error_m": -0.01771848933143455,
+      "upright": -0.009276451055089691,
+      "angular_speed": 1.6881736361892892,
+      "gripper_clearance_m": 0.051656087531254224,
+      "gripper_aperture_m": -0.0004298740077007887,
+      "stable_steps": 0
+    },
+    {
+      "step": 37,
+      "xy_error_m": 0.3183367231130213,
+      "height_error_m": -0.01803681728340606,
+      "upright": 0.006653813483731622,
+      "angular_speed": 0.8645871140155185,
+      "gripper_clearance_m": 0.05159344586688914,
+      "gripper_aperture_m": -0.0006281602437654397,
+      "stable_steps": 0
+    },
+    {
+      "step": 38,
+      "xy_error_m": 0.3032268006923313,
+      "height_error_m": -0.017093589501044393,
+      "upright": -0.016236711379786172,
+      "angular_speed": 1.1503952421923906,
+      "gripper_clearance_m": 0.05154675215423509,
+      "gripper_aperture_m": -0.0006212948102764159,
+      "stable_steps": 0
+    },
+    {
+      "step": 39,
+      "xy_error_m": 0.2870815715572867,
+      "height_error_m": -0.017284772866085762,
+      "upright": -0.016496791140316346,
+      "angular_speed": 0.6047195362758749,
+      "gripper_clearance_m": 0.05190204025359003,
+      "gripper_aperture_m": -0.0005367311284370677,
+      "stable_steps": 0
+    },
+    {
+      "step": 40,
+      "xy_error_m": 0.270954661587943,
+      "height_error_m": -0.01776369962478269,
+      "upright": -0.005212132563040578,
+      "angular_speed": 2.8669482111430713,
+      "gripper_clearance_m": 0.052050533278559095,
+      "gripper_aperture_m": -0.0005774288359431426,
+      "stable_steps": 0
+    },
+    {
+      "step": 41,
+      "xy_error_m": 0.2547306942173089,
+      "height_error_m": -0.017693739892476634,
+      "upright": 0.0035225598875324444,
+      "angular_speed": 1.7016946989590096,
+      "gripper_clearance_m": 0.05204202196149589,
+      "gripper_aperture_m": -0.0005748033875637966,
+      "stable_steps": 0
+    },
+    {
+      "step": 42,
+      "xy_error_m": 0.23850271823111002,
+      "height_error_m": -0.016916188221927697,
+      "upright": -0.014380575046900827,
+      "angular_speed": 1.3175160871804759,
+      "gripper_clearance_m": 0.051618694588979296,
+      "gripper_aperture_m": -0.0005665760634254675,
+      "stable_steps": 0
+    },
+    {
+      "step": 43,
+      "xy_error_m": 0.22107036709570493,
+      "height_error_m": -0.017571607731681593,
+      "upright": -0.011405289627971193,
+      "angular_speed": 1.6265524219162815,
+      "gripper_clearance_m": 0.05221131485331038,
+      "gripper_aperture_m": -0.00043554429437553377,
+      "stable_steps": 0
+    },
+    {
+      "step": 44,
+      "xy_error_m": 0.20448582616122693,
+      "height_error_m": -0.017961112885570563,
+      "upright": 0.010904805024022062,
+      "angular_speed": 2.132632083941939,
+      "gripper_clearance_m": 0.05189200459967188,
+      "gripper_aperture_m": -0.0006523906159764552,
+      "stable_steps": 0
+    },
+    {
+      "step": 45,
+      "xy_error_m": 0.18712649581525145,
+      "height_error_m": -0.01751388595370562,
+      "upright": 0.0032214998927335993,
+      "angular_speed": 1.730829384813141,
+      "gripper_clearance_m": 0.0521614121289868,
+      "gripper_aperture_m": -0.0005604651477256299,
+      "stable_steps": 0
+    },
+    {
+      "step": 46,
+      "xy_error_m": 0.169606200800656,
+      "height_error_m": -0.01640725785190278,
+      "upright": 0.0031058166591204405,
+      "angular_speed": 0.6787664220940257,
+      "gripper_clearance_m": 0.05240392245319073,
+      "gripper_aperture_m": -0.00048562497485517676,
+      "stable_steps": 0
+    },
+    {
+      "step": 47,
+      "xy_error_m": 0.14973913975576975,
+      "height_error_m": -0.015521043984048521,
+      "upright": 0.03228391931121301,
+      "angular_speed": 2.4618129649968115,
+      "gripper_clearance_m": 0.05504374966904085,
+      "gripper_aperture_m": -0.000408344836683583,
+      "stable_steps": 0
+    },
+    {
+      "step": 48,
+      "xy_error_m": 0.13199244950078526,
+      "height_error_m": -0.012431460648848203,
+      "upright": 0.06387736529550689,
+      "angular_speed": 2.274198907920149,
+      "gripper_clearance_m": 0.05560833707589006,
+      "gripper_aperture_m": -0.00045851423011391846,
+      "stable_steps": 0
+    },
+    {
+      "step": 49,
+      "xy_error_m": 0.11286086488424263,
+      "height_error_m": -0.009666846953260588,
+      "upright": 0.18794091395682191,
+      "angular_speed": 1.3976152112858928,
+      "gripper_clearance_m": 0.057853420417582145,
+      "gripper_aperture_m": -0.0006775536853224003,
+      "stable_steps": 0
+    },
+    {
+      "step": 50,
+      "xy_error_m": 0.10221294653137435,
+      "height_error_m": -0.005777963484582704,
+      "upright": 0.3016248202176348,
+      "angular_speed": 2.61313955940657,
+      "gripper_clearance_m": 0.05281281745942796,
+      "gripper_aperture_m": -0.0046051912804185155,
+      "stable_steps": 0
+    },
+    {
+      "step": 51,
+      "xy_error_m": 0.09351780867640044,
+      "height_error_m": 0.0013718550795919215,
+      "upright": 0.3616438623712817,
+      "angular_speed": 3.588479027306859,
+      "gripper_clearance_m": 0.046501400321898353,
+      "gripper_aperture_m": -0.011655160378872266,
+      "stable_steps": 0
+    },
+    {
+      "step": 52,
+      "xy_error_m": 0.08452912733919994,
+      "height_error_m": 0.005350535547049506,
+      "upright": 0.5392514266538954,
+      "angular_speed": 4.875030688874191,
+      "gripper_clearance_m": 0.043277744309825096,
+      "gripper_aperture_m": -0.01816675560776644,
+      "stable_steps": 0
+    },
+    {
+      "step": 53,
+      "xy_error_m": 0.07257289533191912,
+      "height_error_m": 0.008590419784198444,
+      "upright": 0.7377716770090309,
+      "angular_speed": 6.979859024649756,
+      "gripper_clearance_m": 0.045759363724200135,
+      "gripper_aperture_m": -0.020390989610602137,
+      "stable_steps": 0
+    },
+    {
+      "step": 54,
+      "xy_error_m": 0.05659902944834646,
+      "height_error_m": 0.008079097586916273,
+      "upright": 0.918924897352098,
+      "angular_speed": 10.543412883842977,
+      "gripper_clearance_m": 0.056559502628983876,
+      "gripper_aperture_m": -0.014659476166948801,
+      "stable_steps": 0
+    },
+    {
+      "step": 55,
+      "xy_error_m": 0.04298761475978854,
+      "height_error_m": 0.006599302283729902,
+      "upright": 0.9072620331013745,
+      "angular_speed": 7.083976873531668,
+      "gripper_clearance_m": 0.06791406244562653,
+      "gripper_aperture_m": -0.004868310814980395,
+      "stable_steps": 0
+    },
+    {
+      "step": 56,
+      "xy_error_m": 0.03443323374874133,
+      "height_error_m": 0.009856001502763223,
+      "upright": 0.7838540485136725,
+      "angular_speed": 5.994378102444544,
+      "gripper_clearance_m": 0.07480128835208565,
+      "gripper_aperture_m": 0.0003078227925227448,
+      "stable_steps": 0
+    },
+    {
+      "step": 57,
+      "xy_error_m": 0.030494221737112488,
+      "height_error_m": 0.009717809160367075,
+      "upright": 0.6437213340970688,
+      "angular_speed": 4.338533914354623,
+      "gripper_clearance_m": 0.08693753678870482,
+      "gripper_aperture_m": 0.002537449550464706,
+      "stable_steps": 0
+    },
+    {
+      "step": 58,
+      "xy_error_m": 0.026086437317008073,
+      "height_error_m": 0.007919043719827046,
+      "upright": 0.4919917652484676,
+      "angular_speed": 5.347164903414552,
+      "gripper_clearance_m": 0.10254787841903676,
+      "gripper_aperture_m": 0.0035886648189250516,
+      "stable_steps": 0
+    },
+    {
+      "step": 59,
+      "xy_error_m": 0.023970217421166867,
+      "height_error_m": 0.0033752053235936996,
+      "upright": 0.23371880207375645,
+      "angular_speed": 7.677497527978122,
+      "gripper_clearance_m": 0.12212158093055234,
+      "gripper_aperture_m": 0.005633333892732015,
+      "stable_steps": 0
+    },
+    {
+      "step": 60,
+      "xy_error_m": 0.029679274242879878,
+      "height_error_m": -0.0026594746685209003,
+      "upright": -0.06465899411159928,
+      "angular_speed": 1.3643846740625094,
+      "gripper_clearance_m": 0.14420353879709466,
+      "gripper_aperture_m": 0.008856129448692195,
+      "stable_steps": 0
+    },
+    {
+      "step": 61,
+      "xy_error_m": 0.029082643167994988,
+      "height_error_m": -0.0018218920430128072,
+      "upright": -0.047717605239494795,
+      "angular_speed": 1.912281644276079,
+      "gripper_clearance_m": 0.161837707979191,
+      "gripper_aperture_m": 0.01113301219105198,
+      "stable_steps": 0
+    },
+    {
+      "step": 62,
+      "xy_error_m": 0.028368808549252417,
+      "height_error_m": -0.003234704087583029,
+      "upright": 0.050162306699272866,
+      "angular_speed": 1.2449541555180883,
+      "gripper_clearance_m": 0.1836163749752055,
+      "gripper_aperture_m": 0.011042930024893306,
+      "stable_steps": 0
+    },
+    {
+      "step": 63,
+      "xy_error_m": 0.02902376153111314,
+      "height_error_m": -0.0027251685375148105,
+      "upright": 0.04773996636402086,
+      "angular_speed": 0.19793734291615114,
+      "gripper_clearance_m": 0.20333881114961005,
+      "gripper_aperture_m": 0.010067797964383776,
+      "stable_steps": 0
+    },
+    {
+      "step": 64,
+      "xy_error_m": 0.0283398349766831,
+      "height_error_m": -0.002852367005187484,
+      "upright": 0.02988363855033763,
+      "angular_speed": 1.525959672447389,
+      "gripper_clearance_m": 0.2233366711843572,
+      "gripper_aperture_m": 0.01059137583901337,
+      "stable_steps": 0
+    },
+    {
+      "step": 65,
+      "xy_error_m": 0.027932661063957864,
+      "height_error_m": -0.002970812055906269,
+      "upright": 0.019072576053298245,
+      "angular_speed": 0.23794579644743816,
+      "gripper_clearance_m": 0.24251885826674754,
+      "gripper_aperture_m": 0.014131373015563446,
+      "stable_steps": 0
+    },
+    {
+      "step": 66,
+      "xy_error_m": 0.028054725976748955,
+      "height_error_m": -0.0029557340858327175,
+      "upright": 0.02168740833152151,
+      "angular_speed": 0.07231878271940557,
+      "gripper_clearance_m": 0.26056702714862795,
+      "gripper_aperture_m": 0.020355795485420852,
+      "stable_steps": 0
+    },
+    {
+      "step": 67,
+      "xy_error_m": 0.028070864165304663,
+      "height_error_m": -0.002965067704072344,
+      "upright": 0.02191344104396639,
+      "angular_speed": 0.02223794308972865,
+      "gripper_clearance_m": 0.2774494908721345,
+      "gripper_aperture_m": 0.028124781972932597,
+      "stable_steps": 0
+    },
+    {
+      "step": 68,
+      "xy_error_m": 0.02806531084738118,
+      "height_error_m": -0.0029798542762148883,
+      "upright": 0.02153299876463822,
+      "angular_speed": 0.019123329666457325,
+      "gripper_clearance_m": 0.2931069064715793,
+      "gripper_aperture_m": 0.03528027800083612,
+      "stable_steps": 0
+    },
+    {
+      "step": 69,
+      "xy_error_m": 0.0280565136435056,
+      "height_error_m": -0.0029960732487243624,
+      "upright": 0.021048578415820713,
+      "angular_speed": 0.019054326572770005,
+      "gripper_clearance_m": 0.30739371437442503,
+      "gripper_aperture_m": 0.03973135981623217,
+      "stable_steps": 0
+    },
+    {
+      "step": 70,
+      "xy_error_m": 0.02804717797774676,
+      "height_error_m": -0.003008576422866116,
+      "upright": 0.02072364594967994,
+      "angular_speed": 0.010729087349353095,
+      "gripper_clearance_m": 0.3199581557777466,
+      "gripper_aperture_m": 0.04170394413857251,
+      "stable_steps": 0
+    },
+    {
+      "step": 71,
+      "xy_error_m": 0.02803784205790471,
+      "height_error_m": -0.003016543590252496,
+      "upright": 0.020555833525162246,
+      "angular_speed": 0.009439022284982754,
+      "gripper_clearance_m": 0.330533238190717,
+      "gripper_aperture_m": 0.042502459641055715,
+      "stable_steps": 0
+    },
+    {
+      "step": 72,
+      "xy_error_m": 0.028028400667247096,
+      "height_error_m": -0.0030241955947595822,
+      "upright": 0.020360849314077945,
+      "angular_speed": 0.008825719599676615,
+      "gripper_clearance_m": 0.3391126555791897,
+      "gripper_aperture_m": 0.042918118845745735,
+      "stable_steps": 0
+    },
+    {
+      "step": 73,
+      "xy_error_m": 0.028018233868388646,
+      "height_error_m": -0.0030314625635687875,
+      "upright": 0.020171018224364564,
+      "angular_speed": 0.0084103063760697,
+      "gripper_clearance_m": 0.3457231281478845,
+      "gripper_aperture_m": 0.04324562047506624,
+      "stable_steps": 0
+    },
+    {
+      "step": 74,
+      "xy_error_m": 0.028007616000171907,
+      "height_error_m": -0.003038549420480652,
+      "upright": 0.019983512548439587,
+      "angular_speed": 0.008087293011751965,
+      "gripper_clearance_m": 0.35042163908450313,
+      "gripper_aperture_m": 0.04354703146727201,
+      "stable_steps": 0
+    },
+    {
+      "step": 75,
+      "xy_error_m": 0.02799670673429074,
+      "height_error_m": -0.003045559949442611,
+      "upright": 0.019795125278682744,
+      "angular_speed": 0.007826407838235414,
+      "gripper_clearance_m": 0.35323282061593214,
+      "gripper_aperture_m": 0.04378721708877815,
+      "stable_steps": 0
+    },
+    {
+      "step": 76,
+      "xy_error_m": 0.027985581065106065,
+      "height_error_m": -0.0030525378861001595,
+      "upright": 0.019604654598893805,
+      "angular_speed": 0.0076124039707433306,
+      "gripper_clearance_m": 0.354132099339425,
+      "gripper_aperture_m": 0.043990436204979,
+      "stable_steps": 0
+    },
+    {
+      "step": 77,
+      "xy_error_m": 0.027974282503349292,
+      "height_error_m": -0.003059502680631321,
+      "upright": 0.019411799077187753,
+      "angular_speed": 0.007435632981874605,
+      "gripper_clearance_m": 0.35313522506331285,
+      "gripper_aperture_m": 0.04415876983455176,
+      "stable_steps": 0
+    },
+    {
+      "step": 78,
+      "xy_error_m": 0.027962840563808832,
+      "height_error_m": -0.003066463541860298,
+      "upright": 0.019216612508871963,
+      "angular_speed": 0.0072891449699017926,
+      "gripper_clearance_m": 0.3503605310261933,
+      "gripper_aperture_m": 0.044278523884547005,
+      "stable_steps": 0
+    },
+    {
+      "step": 79,
+      "xy_error_m": 0.027951277405410653,
+      "height_error_m": -0.0030734251878107854,
+      "upright": 0.019019274296375677,
+      "angular_speed": 0.007167604177402634,
+      "gripper_clearance_m": 0.34602247071552666,
+      "gripper_aperture_m": 0.0443526601125386,
+      "stable_steps": 0
+    },
+    {
+      "step": 80,
+      "xy_error_m": 0.027939610701294724,
+      "height_error_m": -0.0030803902660248017,
+      "upright": 0.018819996676837744,
+      "angular_speed": 0.007066768904995421,
+      "gripper_clearance_m": 0.34031282347500563,
+      "gripper_aperture_m": 0.044397388028502474,
+      "stable_steps": 0
+    },
+    {
+      "step": 81,
+      "xy_error_m": 0.027927855030209177,
+      "height_error_m": -0.0030873603995866805,
+      "upright": 0.018618988598787786,
+      "angular_speed": 0.0069831990149265746,
+      "gripper_clearance_m": 0.3334175671110542,
+      "gripper_aperture_m": 0.04447549296889372,
+      "stable_steps": 0
+    },
+    {
+      "step": 82,
+      "xy_error_m": 0.027916022639037516,
+      "height_error_m": -0.003094336657238461,
+      "upright": 0.018416442714746125,
+      "angular_speed": 0.006914071871619907,
+      "gripper_clearance_m": 0.32552841650208836,
+      "gripper_aperture_m": 0.04458924537194444,
+      "stable_steps": 0
+    },
+    {
+      "step": 83,
+      "xy_error_m": 0.027904123917185716,
+      "height_error_m": -0.0031013197775703882,
+      "upright": 0.018212531705163723,
+      "angular_speed": 0.006857055488899826,
+      "gripper_clearance_m": 0.31680374182677523,
+      "gripper_aperture_m": 0.04470402619030148,
+      "stable_steps": 0
+    },
+    {
+      "step": 84,
+      "xy_error_m": 0.027892167726406722,
+      "height_error_m": -0.003108310284961835,
+      "upright": 0.018007408286469333,
+      "angular_speed": 0.006810214789469903,
+      "gripper_clearance_m": 0.3074484546712436,
+      "gripper_aperture_m": 0.04479715319182978,
+      "stable_steps": 0
+    },
+    {
+      "step": 85,
+      "xy_error_m": 0.02788016164952426,
+      "height_error_m": -0.003115308555508789,
+      "upright": 0.017801206591281454,
+      "angular_speed": 0.006771939011063347,
+      "gripper_clearance_m": 0.2977573555381332,
+      "gripper_aperture_m": 0.04485820313670321,
+      "stable_steps": 0
+    },
+    {
+      "step": 86,
+      "xy_error_m": 0.027868112187958444,
+      "height_error_m": -0.0031223148581595583,
+      "upright": 0.017594043977231848,
+      "angular_speed": 0.006740883907145034,
+      "gripper_clearance_m": 0.28808001017894663,
+      "gripper_aperture_m": 0.04488606769399194,
+      "stable_steps": 0
+    },
+    {
+      "step": 87,
+      "xy_error_m": 0.027856024923437552,
+      "height_error_m": -0.003129329382413615,
+      "upright": 0.017386022883850143,
+      "angular_speed": 0.006715925034718801,
+      "gripper_clearance_m": 0.2787645489494144,
+      "gripper_aperture_m": 0.0448934320079116,
+      "stable_steps": 0
+    },
+    {
+      "step": 88,
+      "xy_error_m": 0.027843904652716953,
+      "height_error_m": -0.0031363522580037384,
+      "upright": 0.017177232589438016,
+      "angular_speed": 0.006696119715410074,
+      "gripper_clearance_m": 0.2702398710782644,
+      "gripper_aperture_m": 0.04488730105934132,
+      "stable_steps": 0
+    },
+    {
+      "step": 89,
+      "xy_error_m": 0.027831755500960408,
+      "height_error_m": -0.0031433835693677192,
+      "upright": 0.01696775081613958,
+      "angular_speed": 0.006680675938689775,
+      "gripper_clearance_m": 0.26301977018860767,
+      "gripper_aperture_m": 0.044878136032431425,
+      "stable_steps": 0
+    },
+    {
+      "step": 90,
+      "xy_error_m": 0.02781958101776315,
+      "height_error_m": -0.003150423366506061,
+      "upright": 0.016757645171352368,
+      "angular_speed": 0.006668926881424157,
+      "gripper_clearance_m": 0.2574730276166616,
+      "gripper_aperture_m": 0.044880276402789826,
+      "stable_steps": 0
+    },
+    {
+      "step": 91,
+      "xy_error_m": 0.02780738425881094,
+      "height_error_m": -0.0031574716732237773,
+      "upright": 0.01654697442993322,
+      "angular_speed": 0.0066603099907925276,
+      "gripper_clearance_m": 0.25369608945172667,
+      "gripper_aperture_m": 0.04489713256583024,
+      "stable_steps": 0
+    },
+    {
+      "step": 92,
+      "xy_error_m": 0.027795167855529684,
+      "height_error_m": -0.00316452849342419,
+      "upright": 0.016335789668151697,
+      "angular_speed": 0.006654349780238854,
+      "gripper_clearance_m": 0.25157321928725707,
+      "gripper_aperture_m": 0.044932563977682395,
+      "stable_steps": 0
+    },
+    {
+      "step": 93,
+      "xy_error_m": 0.027782934074623653,
+      "height_error_m": -0.003171593815929963,
+      "upright": 0.016124135262440324,
+      "angular_speed": 0.006650643647719067,
+      "gripper_clearance_m": 0.25102326654571483,
+      "gripper_aperture_m": 0.04494944703751023,
+      "stable_steps": 0
+    },
+    {
+      "step": 94,
+      "xy_error_m": 0.02777068486906212,
+      "height_error_m": -0.003178667618184694,
+      "upright": 0.015912049766438938,
+      "angular_speed": 0.00664885015744809,
+      "gripper_clearance_m": 0.25209446512526434,
+      "gripper_aperture_m": 0.04495159962803755,
+      "stable_steps": 0
+    },
+    {
+      "step": 95,
+      "xy_error_m": 0.02775842192180317,
+      "height_error_m": -0.003185749869091814,
+      "upright": 0.015699566679214766,
+      "angular_speed": 0.006648679329485856,
+      "gripper_clearance_m": 0.2549133969326414,
+      "gripper_aperture_m": 0.044958363157130976,
+      "stable_steps": 0
+    },
+    {
+      "step": 96,
+      "xy_error_m": 0.02774614668333439,
+      "height_error_m": -0.0031928405311953956,
+      "upright": 0.015486715116800456,
+      "angular_speed": 0.006649884570826993,
+      "gripper_clearance_m": 0.25957859907803976,
+      "gripper_aperture_m": 0.04496657995903288,
+      "stable_steps": 0
+    },
+    {
+      "step": 97,
+      "xy_error_m": 0.027733860403936165,
+      "height_error_m": -0.0031999395623505955,
+      "upright": 0.01527352039816859,
+      "angular_speed": 0.006652255950090233,
+      "gripper_clearance_m": 0.2660800588263689,
+      "gripper_aperture_m": 0.04497093435621761,
+      "stable_steps": 0
+    },
+    {
+      "step": 98,
+      "xy_error_m": 0.027721564161431015,
+      "height_error_m": -0.00320704691700191,
+      "upright": 0.015060004555716485,
+      "angular_speed": 0.006655614575381754,
+      "gripper_clearance_m": 0.2742102864846017,
+      "gripper_aperture_m": 0.04497332743552475,
+      "stable_steps": 0
+    },
+    {
+      "step": 99,
+      "xy_error_m": 0.02770925888506494,
+      "height_error_m": -0.0032141625471586166,
+      "upright": 0.01484618677939973,
+      "angular_speed": 0.006659807881191594,
+      "gripper_clearance_m": 0.2838758589015069,
+      "gripper_aperture_m": 0.044949399721625066,
+      "stable_steps": 0
+    },
+    {
+      "step": 100,
+      "xy_error_m": 0.027696945376071425,
+      "height_error_m": -0.003221286403136181,
+      "upright": 0.014632083802613504,
+      "angular_speed": 0.006664705665933844,
+      "gripper_clearance_m": 0.29490823004493183,
+      "gripper_aperture_m": 0.0449007113376624,
+      "stable_steps": 0
+    },
+    {
+      "step": 101,
+      "xy_error_m": 0.02768462432538441,
+      "height_error_m": -0.0032284184341198063,
+      "upright": 0.014417710237129944,
+      "angular_speed": 0.006670196752693308,
+      "gripper_clearance_m": 0.3066172577742477,
+      "gripper_aperture_m": 0.044905635933388456,
+      "stable_steps": 0
+    },
+    {
+      "step": 102,
+      "xy_error_m": 0.02767229632890055,
+      "height_error_m": -0.003235558588585652,
+      "upright": 0.014203078863491043,
+      "angular_speed": 0.006676186167864119,
+      "gripper_clearance_m": 0.3184990876738122,
+      "gripper_aperture_m": 0.04490718852578326,
+      "stable_steps": 0
+    },
+    {
+      "step": 103,
+      "xy_error_m": 0.027659961900631965,
+      "height_error_m": -0.0032427068146177462,
+      "upright": 0.013988200882536463,
+      "angular_speed": 0.0066825927524920385,
+      "gripper_clearance_m": 0.3302492505056199,
+      "gripper_aperture_m": 0.044874172405060996,
+      "stable_steps": 0
+    },
+    {
+      "step": 104,
+      "xy_error_m": 0.02764762148404218,
+      "height_error_m": -0.003249863060141356,
+      "upright": 0.01377308613312301,
+      "angular_speed": 0.006689347136226441,
+      "gripper_clearance_m": 0.3416319448138192,
+      "gripper_aperture_m": 0.04481033293858673,
+      "stable_steps": 0
+    },
+    {
+      "step": 105,
+      "xy_error_m": 0.027635275461817415,
+      "height_error_m": -0.003257027273092794,
+      "upright": 0.013557743280380837,
+      "angular_speed": 0.006696390015462854,
+      "gripper_clearance_m": 0.3524267336177448,
+      "gripper_aperture_m": 0.04469806883465021,
+      "stable_steps": 0
+    },
+    {
+      "step": 106,
+      "xy_error_m": 0.027622924164288156,
+      "height_error_m": -0.0032641994015427667,
+      "upright": 0.013342179978421177,
+      "angular_speed": 0.00670367068843458,
+      "gripper_clearance_m": 0.36252206155705785,
+      "gripper_aperture_m": 0.04452038125283813,
+      "stable_steps": 0
+    },
+    {
+      "step": 107,
+      "xy_error_m": 0.027610567876687725,
+      "height_error_m": -0.0032713793937804714,
+      "upright": 0.01312640301081951,
+      "angular_speed": 0.006711145806662613,
+      "gripper_clearance_m": 0.37200822405919237,
+      "gripper_aperture_m": 0.044252770649976104,
+      "stable_steps": 0
+    },
+    {
+      "step": 108,
+      "xy_error_m": 0.027598206845407414,
+      "height_error_m": -0.0032785671983718845,
+      "upright": 0.012910418411883475,
+      "angular_speed": 0.006718778310305367,
+      "gripper_clearance_m": 0.3808925716408973,
+      "gripper_aperture_m": 0.04371332883297571,
+      "stable_steps": 0
+    },
+    {
+      "step": 109,
+      "xy_error_m": 0.027585841283385835,
+      "height_error_m": -0.003285762764195732,
+      "upright": 0.012694231571209118,
+      "angular_speed": 0.006726536518844235,
+      "gripper_clearance_m": 0.3889726737722068,
+      "gripper_aperture_m": 0.04229872520051134,
+      "stable_steps": 0
+    },
+    {
+      "step": 110,
+      "xy_error_m": 0.027573471374752544,
+      "height_error_m": -0.003292966040464085,
+      "upright": 0.01247784732383703,
+      "angular_speed": 0.0067343933542388604,
+      "gripper_clearance_m": 0.39605653977584826,
+      "gripper_aperture_m": 0.03881590513424204,
+      "stable_steps": 0
+    },
+    {
+      "step": 111,
+      "xy_error_m": 0.02756109727882736,
+      "height_error_m": -0.0033001769767326272,
+      "upright": 0.012261270027914044,
+      "angular_speed": 0.0067423256769789585,
+      "gripper_clearance_m": 0.4019218127317371,
+      "gripper_aperture_m": 0.03107023229547262,
+      "stable_steps": 0
+    },
+    {
+      "step": 112,
+      "xy_error_m": 0.027548719133564874,
+      "height_error_m": -0.003307395522900991,
+      "upright": 0.012044503631554338,
+      "angular_speed": 0.0067503137178724386,
+      "gripper_clearance_m": 0.4060886122660006,
+      "gripper_aperture_m": 0.01834527929277605,
+      "stable_steps": 0
+    },
+    {
+      "step": 113,
+      "xy_error_m": 0.027536337058519107,
+      "height_error_m": -0.003314621629207648,
+      "upright": 0.011827551730394799,
+      "angular_speed": 0.006758340591928567,
+      "gripper_clearance_m": 0.4076917444330986,
+      "gripper_aperture_m": 0.00711598451991561,
+      "stable_steps": 0
+    },
+    {
+      "step": 114,
+      "xy_error_m": 0.027523951157396462,
+      "height_error_m": -0.00332185524622175,
+      "upright": 0.011610417617089995,
+      "angular_speed": 0.006766391882378573,
+      "gripper_clearance_m": 0.40603381483102935,
+      "gripper_aperture_m": 0.0021267722396021375,
+      "stable_steps": 0
+    },
+    {
+      "step": 115,
+      "xy_error_m": 0.02751156152025043,
+      "height_error_m": -0.0033290963248308603,
+      "upright": 0.011393104323876926,
+      "angular_speed": 0.0067744552843397735,
+      "gripper_clearance_m": 0.4011711014975773,
+      "gripper_aperture_m": 0.0005097700977200034,
+      "stable_steps": 0
+    },
+    {
+      "step": 116,
+      "xy_error_m": 0.027499168225373176,
+      "height_error_m": -0.0033363448162282427,
+      "upright": 0.011175614659147688,
+      "angular_speed": 0.0067825202999056665,
+      "gripper_clearance_m": 0.39360627664498093,
+      "gripper_aperture_m": 3.517741956152828e-05,
+      "stable_steps": 0
+    },
+    {
+      "step": 117,
+      "xy_error_m": 0.02748677134091872,
+      "height_error_m": -0.0033436006718990385,
+      "upright": 0.010957951238866427,
+      "angular_speed": 0.0067905779769905404,
+      "gripper_clearance_m": 0.38387516887661366,
+      "gripper_aperture_m": 9.595053118338306e-07,
+      "stable_steps": 0
+    },
+    {
+      "step": 118,
+      "xy_error_m": 0.027474370926300545,
+      "height_error_m": -0.0033508638436067772,
+      "upright": 0.010740116513534674,
+      "angular_speed": 0.006798620685813957,
+      "gripper_clearance_m": 0.3724417704675887,
+      "gripper_aperture_m": 2.0103904300986455e-06,
+      "stable_steps": 0
+    },
+    {
+      "step": 119,
+      "xy_error_m": 0.027461967033392418,
+      "height_error_m": -0.003358134283378056,
+      "upright": 0.010522112791343664,
+      "angular_speed": 0.006806641927218399,
+      "gripper_clearance_m": 0.3596992533671915,
+      "gripper_aperture_m": -2.4819219095335334e-06,
+      "stable_steps": 0
+    },
+    {
+      "step": 120,
+      "xy_error_m": 0.0274495597075604,
+      "height_error_m": -0.0033654119434908814,
+      "upright": 0.010303942258029629,
+      "angular_speed": 0.006814636169060464,
+      "gripper_clearance_m": 0.34593592044774535,
+      "gripper_aperture_m": 2.951784625899344e-06,
+      "stable_steps": 0
+    },
+    {
+      "step": 121,
+      "xy_error_m": 0.027437148988549362,
+      "height_error_m": -0.003372696776461459,
+      "upright": 0.010085606993894172,
+      "angular_speed": 0.0068225987057293535,
+      "gripper_clearance_m": 0.3313216771852065,
+      "gripper_aperture_m": -5.49322981118282e-08,
+      "stable_steps": 0
+    },
+    {
+      "step": 122,
+      "xy_error_m": 0.02742473491124437,
+      "height_error_m": -0.003379988735032091,
+      "upright": 0.009867108988387729,
+      "angular_speed": 0.006830525538072343,
+      "gripper_clearance_m": 0.31596940680318164,
+      "gripper_aperture_m": 1.7067361818057924e-06,
+      "stable_steps": 0
+    },
+    {
+      "step": 123,
+      "xy_error_m": 0.027412317506323378,
+      "height_error_m": -0.003387287772161629,
+      "upright": 0.009648450152614202,
+      "angular_speed": 0.006838413270793869,
+      "gripper_clearance_m": 0.299989744426688,
+      "gripper_aperture_m": 2.46160868943791e-05,
+      "stable_steps": 0
+    },
+    {
+      "step": 124,
+      "xy_error_m": 0.027399896800819928,
+      "height_error_m": -0.0033945938410140375,
+      "upright": 0.009429632330025282,
+      "angular_speed": 0.006846259024372568,
+      "gripper_clearance_m": 0.28348759866070616,
+      "gripper_aperture_m": 9.303982310644469e-05,
+      "stable_steps": 0
+    },
+    {
+      "step": 125,
+      "xy_error_m": 0.027387472818603653,
+      "height_error_m": -0.003401906894950346,
+      "upright": 0.009210657305581745,
+      "angular_speed": 0.006854060359997372,
+      "gripper_clearance_m": 0.2665528304525761,
+      "gripper_aperture_m": 0.00018335275119519764,
+      "stable_steps": 0
+    },
+    {
+      "step": 126,
+      "xy_error_m": 0.027375045580793574,
+      "height_error_m": -0.003409226887520711,
+      "upright": 0.008991526813580637,
+      "angular_speed": 0.006861815215211263,
+      "gripper_clearance_m": 0.24926084192698075,
+      "gripper_aperture_m": 0.00022185976984665203,
+      "stable_steps": 0
+    },
+    {
+      "step": 127,
+      "xy_error_m": 0.027362615106112893,
+      "height_error_m": -0.0034165537724565875,
+      "upright": 0.008772242544356823,
+      "angular_speed": 0.006869521848983806,
+      "gripper_clearance_m": 0.23166659187694127,
+      "gripper_aperture_m": 0.00017078967090245856,
+      "stable_steps": 0
+    },
+    {
+      "step": 128,
+      "xy_error_m": 0.027350181411192304,
+      "height_error_m": -0.003423887503665124,
+      "upright": 0.00855280615000176,
+      "angular_speed": 0.0068771787947339265,
+      "gripper_clearance_m": 0.21377372609520406,
+      "gripper_aperture_m": 8.374839401255706e-05,
+      "stable_steps": 0
+    },
+    {
+      "step": 129,
+      "xy_error_m": 0.02733774451083169,
+      "height_error_m": -0.003431228035222722,
+      "upright": 0.008333219249258138,
+      "angular_speed": 0.006884784820150558,
+      "gripper_clearance_m": 0.19559510063573018,
+      "gripper_aperture_m": 2.1696594257823993e-05,
+      "stable_steps": 0
+    },
+    {
+      "step": 130,
+      "xy_error_m": 0.027325304418222115,
+      "height_error_m": -0.00343857532137104,
+      "upright": 0.008113483431687465,
+      "angular_speed": 0.006892338893045295,
+      "gripper_clearance_m": 0.17722142533965285,
+      "gripper_aperture_m": 5.421429274828228e-06,
+      "stable_steps": 0
+    },
+    {
+      "step": 131,
+      "xy_error_m": 0.027312861145138947,
+      "height_error_m": -0.003445929316511831,
+      "upright": 0.007893600261232977,
+      "angular_speed": 0.006899840151867552,
+      "gripper_clearance_m": 0.1588328024840941,
+      "gripper_aperture_m": 5.667603117312506e-06,
+      "stable_steps": 0
+    },
+    {
+      "step": 132,
+      "xy_error_m": 0.027300414702105712,
+      "height_error_m": -0.003453289975203999,
+      "upright": 0.0076735712792543286,
+      "angular_speed": 0.0069072878808624115,
+      "gripper_clearance_m": 0.14067722875381028,
+      "gripper_aperture_m": 1.1985840779687888e-06,
+      "stable_steps": 0
+    },
+    {
+      "step": 133,
+      "xy_error_m": 0.0272879650985344,
+      "height_error_m": -0.0034606572521598267,
+      "upright": 0.0074533980071230695,
+      "angular_speed": 0.006914681488715012,
+      "gripper_clearance_m": 0.12312716414634067,
+      "gripper_aperture_m": 5.755125543779589e-06,
+      "stable_steps": 0
+    },
+    {
+      "step": 134,
+      "xy_error_m": 0.02727551234284686,
+      "height_error_m": -0.0034680311022434185,
+      "upright": 0.0072330819484155255,
+      "angular_speed": 0.006922020490415575,
+      "gripper_clearance_m": 0.10683826334441397,
+      "gripper_aperture_m": 4.495426551558047e-05,
+      "stable_steps": 0
+    },
+    {
+      "step": 135,
+      "xy_error_m": 0.02726305644257878,
+      "height_error_m": -0.0034754114804668723,
+      "upright": 0.007012624590792656,
+      "angular_speed": 0.006929304491513364,
+      "gripper_clearance_m": 0.09291293012994802,
+      "gripper_aperture_m": 0.0003187477984896597,
+      "stable_steps": 0
+    },
+    {
+      "step": 136,
+      "xy_error_m": 0.02725059740446769,
+      "height_error_m": -0.003482798341989557,
+      "upright": 0.006792027407603877,
+      "angular_speed": 0.006936533175132812,
+      "gripper_clearance_m": 0.08311571821884307,
+      "gripper_aperture_m": 0.000956646732839971,
+      "stable_steps": 0
+    },
+    {
+      "step": 137,
+      "xy_error_m": 0.027238135234529972,
+      "height_error_m": -0.003490191642115892,
+      "upright": 0.00657129185923401,
+      "angular_speed": 0.006943706290514422,
+      "gripper_clearance_m": 0.07974570013247505,
+      "gripper_aperture_m": 0.001226792535095402,
+      "stable_steps": 0
+    },
+    {
+      "step": 138,
+      "xy_error_m": 0.027225669938126418,
+      "height_error_m": -0.003497591336295791,
+      "upright": 0.006350419394264225,
+      "angular_speed": 0.006950823643619985,
+      "gripper_clearance_m": 0.08411206771973295,
+      "gripper_aperture_m": 0.0009496716727271781,
+      "stable_steps": 0
+    },
+    {
+      "step": 139,
+      "xy_error_m": 0.027213201520018052,
+      "height_error_m": -0.0035049973801207224,
+      "upright": 0.006129411450441602,
+      "angular_speed": 0.006957885088643645,
+      "gripper_clearance_m": 0.095247800173783,
+      "gripper_aperture_m": 0.0011112106570387492,
+      "stable_steps": 0
+    },
+    {
+      "step": 140,
+      "xy_error_m": 0.02720072998441514,
+      "height_error_m": -0.0035124097293266487,
+      "upright": 0.005908269455512514,
+      "angular_speed": 0.006964890521344956,
+      "gripper_clearance_m": 0.1110591311064394,
+      "gripper_aperture_m": 0.0018670291566522193,
+      "stable_steps": 0
+    },
+    {
+      "step": 141,
+      "xy_error_m": 0.02718825533501876,
+      "height_error_m": -0.0035198283397901986,
+      "upright": 0.005686994827923921,
+      "angular_speed": 0.00697183987280649,
+      "gripper_clearance_m": 0.12971355522682126,
+      "gripper_aperture_m": 0.002983329330615614,
+      "stable_steps": 0
+    },
+    {
+      "step": 142,
+      "xy_error_m": 0.02717577757505685,
+      "height_error_m": -0.0035272531675303864,
+      "upright": 0.0054655889774178935,
+      "angular_speed": 0.006978733104573039,
+      "gripper_clearance_m": 0.1500217095422254,
+      "gripper_aperture_m": 0.0036185487570309437,
+      "stable_steps": 0
+    },
+    {
+      "step": 143,
+      "xy_error_m": 0.027163296707315186,
+      "height_error_m": -0.0035346841687076136,
+      "upright": 0.005244053305539079,
+      "angular_speed": 0.006985570204303354,
+      "gripper_clearance_m": 0.171339477106414,
+      "gripper_aperture_m": 0.0032808613119509364,
+      "stable_steps": 0
+    },
+    {
+      "step": 144,
+      "xy_error_m": 0.027150812734164448,
+      "height_error_m": -0.0035421212996243345,
+      "upright": 0.005022389206050363,
+      "angular_speed": 0.006992351182141931,
+      "gripper_clearance_m": 0.19276316403544794,
+      "gripper_aperture_m": 0.002850093514871772,
+      "stable_steps": 0
+    },
+    {
+      "step": 145,
+      "xy_error_m": 0.027138325657583565,
+      "height_error_m": -0.003549564516724113,
+      "upright": 0.004800598065290911,
+      "angular_speed": 0.006999076067468394,
+      "gripper_clearance_m": 0.21320929837497435,
+      "gripper_aperture_m": 0.0034614666272045056,
+      "stable_steps": 0
+    },
+    {
+      "step": 146,
+      "xy_error_m": 0.02712583547917963,
+      "height_error_m": -0.003557013776593343,
+      "upright": 0.004578681262483713,
+      "angular_speed": 0.007005744906412759,
+      "gripper_clearance_m": 0.23233751456200258,
+      "gripper_aperture_m": 0.006185504400332204,
+      "stable_steps": 0
+    },
+    {
+      "step": 147,
+      "xy_error_m": 0.02711334220020655,
+      "height_error_m": -0.0035644690359589726,
+      "upright": 0.0043566401699839455,
+      "angular_speed": 0.007012357759432684,
+      "gripper_clearance_m": 0.25030536677940995,
+      "gripper_aperture_m": 0.010685984320311495,
+      "stable_steps": 0
+    },
+    {
+      "step": 148,
+      "xy_error_m": 0.027100845821579456,
+      "height_error_m": -0.0035719302516918905,
+      "upright": 0.0041344761534912,
+      "angular_speed": 0.007018914699544204,
+      "gripper_clearance_m": 0.2672850232187327,
+      "gripper_aperture_m": 0.0162959929895933,
+      "stable_steps": 0
+    },
+    {
+      "step": 149,
+      "xy_error_m": 0.02708834634388886,
+      "height_error_m": -0.0035793973808052604,
+      "upright": 0.003912190572226595,
+      "angular_speed": 0.007025415810639781,
+      "gripper_clearance_m": 0.28336332525658364,
+      "gripper_aperture_m": 0.02350225273725861,
+      "stable_steps": 0
+    },
+    {
+      "step": 150,
+      "xy_error_m": 0.027075843767412917,
+      "height_error_m": -0.003586870380455298,
+      "upright": 0.0036897847790826263,
+      "angular_speed": 0.007031861186001674,
+      "gripper_clearance_m": 0.29856168094584035,
+      "gripper_aperture_m": 0.031378653913999646,
+      "stable_steps": 0
+    },
+    {
+      "step": 151,
+      "xy_error_m": 0.027063338092127413,
+      "height_error_m": -0.0035943492079422157,
+      "upright": 0.003467260120741434,
+      "angular_speed": 0.007038250927246411,
+      "gripper_clearance_m": 0.3127223262274386,
+      "gripper_aperture_m": 0.03747055128844887,
+      "stable_steps": 0
+    },
+    {
+      "step": 152,
+      "xy_error_m": 0.02705082931771579,
+      "height_error_m": -0.0036018338207109424,
+      "upright": 0.0032446179377849625,
+      "angular_speed": 0.007044585143341664,
+      "gripper_clearance_m": 0.325463007728471,
+      "gripper_aperture_m": 0.04078716768765069,
+      "stable_steps": 0
+    },
+    {
+      "step": 153,
+      "xy_error_m": 0.027038317443577747,
+      "height_error_m": -0.003609324176350792,
+      "upright": 0.0030218595647650316,
+      "angular_speed": 0.007050863949585236,
+      "gripper_clearance_m": 0.33644076410194085,
+      "gripper_aperture_m": 0.04225098000821589,
+      "stable_steps": 0
+    },
+    {
+      "step": 154,
+      "xy_error_m": 0.02702580246883649,
+      "height_error_m": -0.0036168202325963517,
+      "upright": 0.002798986330289851,
+      "angular_speed": 0.007057087466943659,
+      "gripper_clearance_m": 0.34551093212599915,
+      "gripper_aperture_m": 0.04291330661814102,
+      "stable_steps": 0
+    },
+    {
+      "step": 155,
+      "xy_error_m": 0.02701328439234597,
+      "height_error_m": -0.003624321947328868,
+      "upright": 0.0025759995570697886,
+      "angular_speed": 0.007063255821639327,
+      "gripper_clearance_m": 0.3526366479800363,
+      "gripper_aperture_m": 0.04330890373719559,
+      "stable_steps": 0
+    },
+    {
+      "step": 156,
+      "xy_error_m": 0.02700076321269713,
+      "height_error_m": -0.0036318292785751938,
+      "upright": 0.0023529005619621797,
+      "angular_speed": 0.007069369144205016,
+      "gripper_clearance_m": 0.357786772228824,
+      "gripper_aperture_m": 0.04359043772903717,
+      "stable_steps": 0
+    },
+    {
+      "step": 157,
+      "xy_error_m": 0.026988238928223926,
+      "height_error_m": -0.00363934218451073,
+      "upright": 0.0021296906560149785,
+      "angular_speed": 0.007075427569493288,
+      "gripper_clearance_m": 0.3609263191494419,
+      "gripper_aperture_m": 0.04379930169758424,
+      "stable_steps": 0
+    },
+    {
+      "step": 158,
+      "xy_error_m": 0.026975711537008597,
+      "height_error_m": -0.0036468606234573153,
+      "upright": 0.0019063711444913117,
+      "angular_speed": 0.0070814312359075435,
+      "gripper_clearance_m": 0.36203256664695815,
+      "gripper_aperture_m": 0.043979570502672746,
+      "stable_steps": 0
+    },
+    {
+      "step": 159,
+      "xy_error_m": 0.026963181036887045,
+      "height_error_m": -0.0036543845538858366,
+      "upright": 0.0016829433268958534,
+      "angular_speed": 0.007087380285286283,
+      "gripper_clearance_m": 0.3610974884751844,
+      "gripper_aperture_m": 0.04414840137112672,
+      "stable_steps": 0
+    },
+    {
+      "step": 160,
+      "xy_error_m": 0.02695064742545298,
+      "height_error_m": -0.003661913934415839,
+      "upright": 0.0014594084969887962,
+      "angular_speed": 0.007093274862513781,
+      "gripper_clearance_m": 0.3582772142062924,
+      "gripper_aperture_m": 0.04428141668861583,
+      "stable_steps": 0
+    },
+    {
+      "step": 161,
+      "xy_error_m": 0.02693811070006305,
+      "height_error_m": -0.0036694487238169704,
+      "upright": 0.0012357679428060576,
+      "angular_speed": 0.007099115115464792,
+      "gripper_clearance_m": 0.3537910285913593,
+      "gripper_aperture_m": 0.04435916093392646,
+      "stable_steps": 0
+    },
+    {
+      "step": 162,
+      "xy_error_m": 0.026925570857840884,
+      "height_error_m": -0.003676988881008758,
+      "upright": 0.0010120229466568688,
+      "angular_speed": 0.007104901194517746,
+      "gripper_clearance_m": 0.347847985716959,
+      "gripper_aperture_m": 0.044426730738410455,
+      "stable_steps": 0
+    },
+    {
+      "step": 163,
+      "xy_error_m": 0.026913027895680838,
+      "height_error_m": -0.003684534365061387,
+      "upright": 0.0007881747851453368,
+      "angular_speed": 0.007110633252561062,
+      "gripper_clearance_m": 0.34066150790480687,
+      "gripper_aperture_m": 0.04450989645695855,
+      "stable_steps": 0
+    },
+    {
+      "step": 164,
+      "xy_error_m": 0.026903706001139886,
+      "height_error_m": -0.003691476914042202,
+      "upright": 0.0006823122969600789,
+      "angular_speed": 0.0062067042440441976,
+      "gripper_clearance_m": 0.3324515484985183,
+      "gripper_aperture_m": 0.04462119858551367,
+      "stable_steps": 0
+    },
+    {
+      "step": 165,
+      "xy_error_m": 0.02689398859200424,
+      "height_error_m": -0.0036977005135923613,
+      "upright": 0.0005637433200673184,
+      "angular_speed": 0.005506741260596914,
+      "gripper_clearance_m": 0.32342306737133325,
+      "gripper_aperture_m": 0.044728607087223225,
+      "stable_steps": 0
+    },
+    {
+      "step": 166,
+      "xy_error_m": 0.02688401852143979,
+      "height_error_m": -0.0037036130019594826,
+      "upright": 0.00042731259941539493,
+      "angular_speed": 0.0052241578246194674,
+      "gripper_clearance_m": 0.31378103497070753,
+      "gripper_aperture_m": 0.04481535473914099,
+      "stable_steps": 0
+    },
+    {
+      "step": 167,
+      "xy_error_m": 0.026874254436655545,
+      "height_error_m": -0.003709351143492301,
+      "upright": 0.00028924139119415604,
+      "angular_speed": 0.005002121247703519,
+      "gripper_clearance_m": 0.3037996684441728,
+      "gripper_aperture_m": 0.044870926866996334,
+      "stable_steps": 0
+    },
+    {
+      "step": 168,
+      "xy_error_m": 0.026864779157944052,
+      "height_error_m": -0.0037149174983094335,
+      "upright": 0.00015485585538945607,
+      "angular_speed": 0.0048228414834723225,
+      "gripper_clearance_m": 0.2938456974882861,
+      "gripper_aperture_m": 0.04489571491135351,
+      "stable_steps": 0
+    },
+    {
+      "step": 169,
+      "xy_error_m": 0.02685558907512104,
+      "height_error_m": -0.0037203031557999644,
+      "upright": 3.532850226455053e-05,
+      "angular_speed": 0.004808336513761036,
+      "gripper_clearance_m": 0.2842635457095378,
+      "gripper_aperture_m": 0.04490260903668921,
+      "stable_steps": 0
+    },
+    {
+      "step": 170,
+      "xy_error_m": 0.02684647958709476,
+      "height_error_m": -0.003725972207884065,
+      "upright": 2.6472637318624564e-05,
+      "angular_speed": 0.005789365935512298,
+      "gripper_clearance_m": 0.2754487833143456,
+      "gripper_aperture_m": 0.044896372492190334,
+      "stable_steps": 0
+    },
+    {
+      "step": 171,
+      "xy_error_m": 0.026837251090795575,
+      "height_error_m": -0.0037311358624205204,
+      "upright": 2.476212136569983e-05,
+      "angular_speed": 0.005113907996770941,
+      "gripper_clearance_m": 0.2679272766367438,
+      "gripper_aperture_m": 0.04488608108404817,
+      "stable_steps": 0
+    },
+    {
+      "step": 172,
+      "xy_error_m": 0.026828088301803457,
+      "height_error_m": -0.003735978467386436,
+      "upright": 2.859645648678466e-05,
+      "angular_speed": 0.0047389372016732375,
+      "gripper_clearance_m": 0.26207156451234803,
+      "gripper_aperture_m": 0.04489019871039858,
+      "stable_steps": 0
+    },
+    {
+      "step": 173,
+      "xy_error_m": 0.026819115737168102,
+      "height_error_m": -0.0037405275702413476,
+      "upright": 2.4648293517354897e-05,
+      "angular_speed": 0.004499781702467095,
+      "gripper_clearance_m": 0.25800151352871403,
+      "gripper_aperture_m": 0.04490570597753696,
+      "stable_steps": 0
+    },
+    {
+      "step": 174,
+      "xy_error_m": 0.026810383797946296,
+      "height_error_m": -0.003744875509390122,
+      "upright": 2.6900294293863425e-05,
+      "angular_speed": 0.005310842688706578,
+      "gripper_clearance_m": 0.25559865556155986,
+      "gripper_aperture_m": 0.04493812597640316,
+      "stable_steps": 0
+    },
+    {
+      "step": 175,
+      "xy_error_m": 0.026801934479632437,
+      "height_error_m": -0.0037489676032982366,
+      "upright": 2.581081809144986e-05,
+      "angular_speed": 0.005073756049797904,
+      "gripper_clearance_m": 0.25473375354837324,
+      "gripper_aperture_m": 0.04495104261512307,
+      "stable_steps": 0
+    },
+    {
+      "step": 176,
+      "xy_error_m": 0.026795606364867143,
+      "height_error_m": -0.0037535373648461268,
+      "upright": 3.2235881868642596e-05,
+      "angular_speed": 0.006234561744153048,
+      "gripper_clearance_m": 0.2554670596850541,
+      "gripper_aperture_m": 0.04495615841012019,
+      "stable_steps": 0
+    },
+    {
+      "step": 177,
+      "xy_error_m": 0.02678853184942847,
+      "height_error_m": -0.003758275416100798,
+      "upright": 3.1382848994031265e-05,
+      "angular_speed": 0.01238698932552133,
+      "gripper_clearance_m": 0.25794573659236086,
+      "gripper_aperture_m": 0.04496326268582362,
+      "stable_steps": 0
+    },
+    {
+      "step": 178,
+      "xy_error_m": 0.026780174978559487,
+      "height_error_m": -0.00376315752385159,
+      "upright": 3.155274403680505e-05,
+      "angular_speed": 0.005914921310426328,
+      "gripper_clearance_m": 0.26226116853636927,
+      "gripper_aperture_m": 0.04497083171420972,
+      "stable_steps": 0
+    },
+    {
+      "step": 179,
+      "xy_error_m": 0.026770628524759695,
+      "height_error_m": -0.0037685841919081753,
+      "upright": 2.611802701821958e-05,
+      "angular_speed": 0.017800584229242463,
+      "gripper_clearance_m": 0.26842688045056934,
+      "gripper_aperture_m": 0.044974415189823536,
+      "stable_steps": 0
+    },
+    {
+      "step": 180,
+      "xy_error_m": 0.026761755173505545,
+      "height_error_m": -0.0037735965944318273,
+      "upright": 3.4798778549116616e-05,
+      "angular_speed": 0.022035655098759346,
+      "gripper_clearance_m": 0.2762267756124501,
+      "gripper_aperture_m": 0.0449738758536385,
+      "stable_steps": 0
+    },
+    {
+      "step": 181,
+      "xy_error_m": 0.026752915890527446,
+      "height_error_m": -0.003779281253086797,
+      "upright": 1.3336022566538125e-05,
+      "angular_speed": 0.008671862876911792,
+      "gripper_clearance_m": 0.28555472150519245,
+      "gripper_aperture_m": 0.04495416106521796,
+      "stable_steps": 0
+    },
+    {
+      "step": 182,
+      "xy_error_m": 0.026744758725596476,
+      "height_error_m": -0.003784954399462803,
+      "upright": 1.8488115035259628e-05,
+      "angular_speed": 0.009874017565702152,
+      "gripper_clearance_m": 0.2963238773549,
+      "gripper_aperture_m": 0.044897996928711284,
+      "stable_steps": 0
+    },
+    {
+      "step": 183,
+      "xy_error_m": 0.02673579878425084,
+      "height_error_m": -0.0037902120957887253,
+      "upright": 1.2443474778717212e-05,
+      "angular_speed": 0.01574462825375312,
+      "gripper_clearance_m": 0.30783314844202564,
+      "gripper_aperture_m": 0.04490301726792127,
+      "stable_steps": 0
+    },
+    {
+      "step": 184,
+      "xy_error_m": 0.02672827553769296,
+      "height_error_m": -0.0037958201422082505,
+      "upright": 3.305228660992893e-05,
+      "angular_speed": 0.02498415460259635,
+      "gripper_clearance_m": 0.3195818386186624,
+      "gripper_aperture_m": 0.044914976855463494,
+      "stable_steps": 0
+    },
+    {
+      "step": 185,
+      "xy_error_m": 0.026720046219139326,
+      "height_error_m": -0.0038003335167534624,
+      "upright": 2.612460138175232e-05,
+      "angular_speed": 0.017633019046116596,
+      "gripper_clearance_m": 0.3312907808200567,
+      "gripper_aperture_m": 0.044888219227178866,
+      "stable_steps": 0
+    },
+    {
+      "step": 186,
+      "xy_error_m": 0.026711563306166402,
+      "height_error_m": -0.0038049566760021136,
+      "upright": 2.0070477402170384e-05,
+      "angular_speed": 0.013513690421204325,
+      "gripper_clearance_m": 0.34272215365357106,
+      "gripper_aperture_m": 0.044827330452998394,
+      "stable_steps": 0
+    },
+    {
+      "step": 187,
+      "xy_error_m": 0.026706715172319238,
+      "height_error_m": -0.003809942204945127,
+      "upright": 3.639660293834092e-05,
+      "angular_speed": 0.009702369584609703,
+      "gripper_clearance_m": 0.3536940088118832,
+      "gripper_aperture_m": 0.04472518691291273,
+      "stable_steps": 0
+    },
+    {
+      "step": 188,
+      "xy_error_m": 0.02670144147681132,
+      "height_error_m": -0.0038193096862138565,
+      "upright": 2.202312701026464e-05,
+      "angular_speed": 0.01383149853086909,
+      "gripper_clearance_m": 0.36415732625063263,
+      "gripper_aperture_m": 0.04459310513385271,
+      "stable_steps": 0
+    },
+    {
+      "step": 189,
+      "xy_error_m": 0.026702612918617388,
+      "height_error_m": -0.003830130075661742,
+      "upright": 4.30245632491999e-05,
+      "angular_speed": 0.035943109193864224,
+      "gripper_clearance_m": 0.3741035043018594,
+      "gripper_aperture_m": 0.04431164441098393,
+      "stable_steps": 0
+    },
+    {
+      "step": 190,
+      "xy_error_m": 0.026699759461162566,
+      "height_error_m": -0.003847212254236454,
+      "upright": 3.88706824370616e-05,
+      "angular_speed": 0.07764269185910683,
+      "gripper_clearance_m": 0.3834034167639073,
+      "gripper_aperture_m": 0.0437808861873704,
+      "stable_steps": 0
+    },
+    {
+      "step": 191,
+      "xy_error_m": 0.026693878671669724,
+      "height_error_m": -0.0038568419084116234,
+      "upright": 7.592448467845861e-05,
+      "angular_speed": 0.028781748596705452,
+      "gripper_clearance_m": 0.39191953776148314,
+      "gripper_aperture_m": 0.042644170437457,
+      "stable_steps": 0
+    },
+    {
+      "step": 192,
+      "xy_error_m": 0.02668766089965825,
+      "height_error_m": -0.003865565210595334,
+      "upright": 0.00010349990660087766,
+      "angular_speed": 0.02068471507293324,
+      "gripper_clearance_m": 0.39947201936825355,
+      "gripper_aperture_m": 0.039714729328378516,
+      "stable_steps": 0
+    },
+    {
+      "step": 193,
+      "xy_error_m": 0.026682081837445477,
+      "height_error_m": -0.003871471167210927,
+      "upright": -9.221128219639996e-07,
+      "angular_speed": 0.023812801859943965,
+      "gripper_clearance_m": 0.4057423587937562,
+      "gripper_aperture_m": 0.03286692300449895,
+      "stable_steps": 0
+    },
+    {
+      "step": 194,
+      "xy_error_m": 0.026678266886625536,
+      "height_error_m": -0.003879298830261335,
+      "upright": -4.5833651965599895e-05,
+      "angular_speed": 0.05161593932581526,
+      "gripper_clearance_m": 0.41026827348547984,
+      "gripper_aperture_m": 0.020243673201068187,
+      "stable_steps": 0
+    },
+    {
+      "step": 195,
+      "xy_error_m": 0.026673544498899745,
+      "height_error_m": -0.0038914325478185408,
+      "upright": 8.85384780313931e-05,
+      "angular_speed": 0.03698230607121475,
+      "gripper_clearance_m": 0.412266206961882,
+      "gripper_aperture_m": 0.008084463596522772,
+      "stable_steps": 0
+    },
+    {
+      "step": 196,
+      "xy_error_m": 0.026668735507134972,
+      "height_error_m": -0.003908187191235257,
+      "upright": 0.000105534096503615,
+      "angular_speed": 0.044203767343797655,
+      "gripper_clearance_m": 0.41104095217198394,
+      "gripper_aperture_m": 0.0024372203679885484,
+      "stable_steps": 0
+    },
+    {
+      "step": 197,
+      "xy_error_m": 0.026659902839073213,
+      "height_error_m": -0.003915292272590187,
+      "upright": 8.797023739996745e-05,
+      "angular_speed": 0.04295283522189876,
+      "gripper_clearance_m": 0.40658214885404764,
+      "gripper_aperture_m": 0.0005940983657490451,
+      "stable_steps": 0
+    },
+    {
+      "step": 198,
+      "xy_error_m": 0.026659792138829227,
+      "height_error_m": -0.003916373951206087,
+      "upright": -3.23638069322299e-05,
+      "angular_speed": 0.05110106315990641,
+      "gripper_clearance_m": 0.39936192661882947,
+      "gripper_aperture_m": 6.458970780919331e-05,
+      "stable_steps": 0
+    },
+    {
+      "step": 199,
+      "xy_error_m": 0.02665647787451067,
+      "height_error_m": -0.003928090946301532,
+      "upright": 7.646566584942026e-05,
+      "angular_speed": 0.054597874670287386,
+      "gripper_clearance_m": 0.38990974922236643,
+      "gripper_aperture_m": -4.82355709778028e-06,
+      "stable_steps": 0
+    },
+    {
+      "step": 200,
+      "xy_error_m": 0.026672406927693543,
+      "height_error_m": -0.003908046013945177,
+      "upright": 1.2625076907976998e-05,
+      "angular_speed": 0.02887713755925684,
+      "gripper_clearance_m": 0.3787093725816597,
+      "gripper_aperture_m": 1.5758770942721188e-06,
+      "stable_steps": 0
+    }
+  ]
+}

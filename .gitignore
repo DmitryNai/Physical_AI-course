@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+runs/
+/data/
+dist/
+/reproduced/
+.superpowers/
+*.mp4

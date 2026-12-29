@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "report": "REPORT.md",
+  "models": [
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "rl": "runs/ppo_normal_resets/experts/ur5e/cup_plate/last.zip",
+      "bc_baseline": "runs/ur5e/cup_plate/bc_image/best.ts",
+      "bc_proprio": "runs/ur5e/cup_plate/bc_multimodal/best.ts",
+      "bc_robust": "runs/ur5e/cup_plate/bc_multimodal_augmented/best.ts"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+Completed 5/50 rollouts, 5 successes
+Completed 10/50 rollouts, 10 successes
+Completed 15/50 rollouts, 15 successes
+Completed 20/50 rollouts, 20 successes
+Completed 25/50 rollouts, 25 successes
+Completed 30/50 rollouts, 30 successes
+Completed 35/50 rollouts, 35 successes
+Completed 40/50 rollouts, 40 successes
+Completed 45/50 rollouts, 45 successes
+Completed 50/50 rollouts, 50 successes
+{
+  "robot": "ur5e",
+  "task": "cup_plate",
+  "parameters": {
+    "light": {
+      "key_light": {
+        "diffuse": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      }
+    }
+  },
+  "max_steps": 1000,
+  "success_rate": 1.0,
+  "successes": 50,
+  "n": 50,
+  "wilson_95": [
+    0.9286524008666414,
+    1.0
+  ],
+  "by_goal_slot": {
+    "0": {
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0
+    }
+  },
+  "runtime_provenance": {
+    "environment_sha256": "f58584687cefa4f1f0e4524376c1ab0e7dc8fde88e61e5e0fe640c311fafef94",
+    "scenes_sha256": "6b5cdc47f0a9f43fcffdfdca61f3f344f87f7291aa332b59d71fbae183eb753c",
+    "mujoco_version": "3.3.7",
+    "reward_version": 3,
+    "success_version": 2,
+    "render_backend": "glfw",
+    "platform": "win32"
+  },
+  "checkpoint": "runs\\ur5e\\cup_plate\\bc_multimodal_augmented\\best.ts",
+  "kind": "bc",
+  "checkpoint_sha256": "b1bea4e689bf87baa62c16c1f8afc0ee8d264c60a6b972758092c4eda7a29c24"
+}

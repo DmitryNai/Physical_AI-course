@@ -1,0 +1,13 @@
+* text=auto eol=lf
+assets/** -text
+data/** -text
+runs/** -text
+*.sh text eol=lf
+*.png binary
+*.npz binary
+*.pt binary
+*.ts binary
+*.zip binary
+*.parquet binary
+*.mp4 binary
+events.out.tfevents.* binary

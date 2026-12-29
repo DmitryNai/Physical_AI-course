@@ -1,0 +1,7 @@
+{
+  "ur5e/cup_plate": {
+    "checkpoint": "experts/ur5e/cup_plate/last.zip",
+    "sha256": "b29de64e3898f4fa67c7fd960272f666de6b269f77ffc8aed52a6436182228df",
+    "source_stage": "cup_plate_phase_00"
+  }
+}
